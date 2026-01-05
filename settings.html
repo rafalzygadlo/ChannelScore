@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Ustawienia Pluginu</title>
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<style>
+  body { display: flex; height: 100vh; margin: 0; }
+  .sidebar { width: 180px; background:#2c3e50; color:#fff; padding-top:20px; }
+  .menu-item { padding:12px 20px; cursor:pointer; }
+  .menu-item.active { background:#1abc9c; }
+  .menu-item:hover { background:#34495e; }
+  .content { flex:1; padding:20px; overflow:auto; }
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <h4 class="text-center">Ustawienia</h4>
+  <div class="menu-item active" data-tab="general">Ogólne</div>
+  <div class="menu-item" data-tab="notifications">Powiadomienia</div>
+  <div class="menu-item" data-tab="about">O pluginie</div>
+</div>
+
+<div class="content">
+  <div id="general" class="tab-content">
+    <h5>Ogólne ustawienia</h5>
+    <label>Twoje miasto:</label>
+    <input type="text" id="city" class="form-control mb-1">
+    <label>Wiadomość:</label>
+    <input type="text" id="message" class="form-control mb-1">
+    <label>Strony do śledzenia (jedna per linia):</label>
+    <textarea id="sites" class="form-control mb-2" rows="5"></textarea>
+    <button id="saveBtn" class="btn btn-success">💾 Zapisz</button>
+  </div>
+
+  <div id="notifications" class="tab-content" style="display:none;">
+    <h5>Powiadomienia</h5>
+    <p>Opcje powiadomień w przyszłości.</p>
+  </div>
+
+  <div id="about" class="tab-content" style="display:none;">
+    <h5>O pluginie</h5>
+    <p>Wersja 1.4<br>Plugin rafal<br>Pokazuje banner i ostatnie wiadomości.</p>
+  </div>
+</div>
+
+<script src="settings.js"></script>
+</body>
+</html>

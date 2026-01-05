@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Moje Miasto Plugin</title>
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<style>
+  body { width: 300px; height: 400px; padding: 10px; }
+  #messagesList { max-height: 150px; overflow-y: auto; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h5>⚙️ Moje Miasto</h5>
+
+  <button id="openSettings" class="btn btn-secondary w-100 mb-2">Otwórz ustawienia</button>
+
+  <ul class="nav nav-tabs" id="popupTabs">
+    <li class="nav-item">
+      <a class="nav-link active" data-bs-toggle="tab" href="#tabSettings">Ustawienia</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" data-bs-toggle="tab" href="#tabMessages">Wiadomości</a>
+    </li>
+  </ul>
+
+  <div class="tab-content mt-2">
+    <div class="tab-pane fade show active" id="tabSettings">
+      <label>Miasto:</label>
+      <input type="text" id="city" class="form-control mb-1">
+      <label>Wiadomość:</label>
+      <input type="text" id="message" class="form-control mb-1">
+      <button id="saveBtn" class="btn btn-success w-100 mb-2">💾 Zapisz</button>
+    </div>
+    <div class="tab-pane fade" id="tabMessages">
+      <ul id="messagesList" class="list-group"></ul>
+    </div>
+  </div>
+</div>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
